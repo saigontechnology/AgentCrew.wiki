@@ -84,7 +84,7 @@ Create a system prompt for Engineer Agent that will be helpful for Software Engi
 ```
 ## Agents config
 
-With each agent, you need to define carefully of these information below to achieve best result. To open agent config, click on **Settings** > **Agents Configuration**. In Console UI, use `/edit_agents` command
+With each agent, you need to define carefully of these information below to achieve best result. To open agent config, click on **Settings** > **Agents Configuration**. In Console UI, use `/edit_agent` command
 ### Name and Description
 
 Agent's name and description should have clear information of what is the agent's responsibilities. these information will be used for other agents to identify suitable agent for transferring user request. Agent's `name` must not contains any space.
