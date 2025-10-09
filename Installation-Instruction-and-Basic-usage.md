@@ -71,7 +71,7 @@ Agentcrew uses Tavily for search through internet so you need to provide `TAVILY
 
 **Noted**: With `browser` tool, Agent still be able to search using browser but it's ways less effective compare to Tavily.
 
-# Setup Agents and MCPs
+# Setup Agents
 The default agent of `agentcrew` is `PromptMaker`. You can use this agent to generate system prompt for other agents that focuses to a specific task. Here are some example prompts to create a system prompt agent:
 
 - System prompt for an Agent specialize on building React project.
@@ -129,3 +129,5 @@ Very effective in working on Angular project, especially setting up project from
 #### 3 Dotnet Agent:
 Agent url: [https://agentcrew.dev/agents/Dotnet.toml](https://agentcrew.dev/agents/Dotnet.toml)  
 Specialize in working on asp.net core project. Understand about Clean Architecture with DDD and dotnet cli.
+
+# Setup MCPs
