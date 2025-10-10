@@ -1,40 +1,47 @@
-# Installation
+# Prerequisties
 
-Choose either Option 1 or 2 to install `agentcrew`. if the Option 1 failed due to execution policy on windows follows Option 2.
-
-## Option 1: One-line installer
+## Install uv for package manager
 
 ### Windows
 ```bash
-powershell -ExecutionPolicy RemoteSigned -c "irm https://agentcrew.dev/install.ps1 | iex"
-```
-### Linux and MacOS
-```bash
-curl -LsSf https://agentcrew.dev/install.sh | bash
-```
-## Option 2: Install from PyPI package indexer
-
-### Install uv for package manager
-
-#### Windows
-```bash
 powershell -ExecutionPolicy RemoteSigned -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
-#### Linux or MacOS
+### Linux or MacOS
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 Follow uv instruction for more information [here](https://docs.astral.sh/uv/getting-started/installation/)
 
-### Install Agentcrew as a tool
-#### Linux or Windows
+
+# Installation
+
+Choose either Option 1 or 2 to install `agentcrew`.
+
+## Option 1: Install from PyPI indexer
+
+### Linux or Windows
 ```bash
 uv tool install --python=3.12 --force agentcrew-ai[cpu] --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match --native-tls
 ```
 
-#### MacOS
+### MacOS
 ```bash
 uv tool install --python=3.12 --force 'agentcrew-ai[cpu]' --index https://pypi.org/simple/ --index-strategy unsafe-best-match --native-tls
+```
+
+## Option 2: Install from the source
+
+### Clone the repository
+
+```bash
+git clone https://github.com/saigontechnology/AgentCrew.git
+```
+
+### Use uv to install from source
+
+```bash
+cd AgentCrew
+uv tool install --python=3.12 .[cpu] --reinstall
 ```
 
 # Configure API keys
