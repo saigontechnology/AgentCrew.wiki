@@ -1,5 +1,3 @@
-# Git Commit with AI-Generated Messages
-
 ## Overview
 
 Automate the creation of high-quality, standardized commit messages using AgentCrew AI. This recipe demonstrates how to leverage AI to generate [Conventional Commits](https://www.conventionalcommits.org/) compliant messages from your staged git changes.
