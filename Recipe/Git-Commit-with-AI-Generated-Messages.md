@@ -122,7 +122,7 @@ function Invoke-AICommit {
         --agent-config='https://raw.githubusercontent.com/saigontechnology/AgentCrew/refs/heads/main/examples/agents/jobs/commit-message-generator.toml' `
         --provider='openai' `
         --model-id="gpt-4o-mini" `
-        $diffContent 2>&1
+        "$diffContent" 2>&1
 
     if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($message)) {
         Write-Error "Error: Failed to generate commit message"
